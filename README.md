@@ -2838,6 +2838,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   
   [![Regime MCP connector](https://glama.ai/mcp/connectors/xyz.regimetoken/regime/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.regimetoken/regime)
   🔓 - Checks crypto trading claims on real price history: leverage liquidations, drawdown, DCA, stop-loss, seasonality.
+- [RegimeAPI](https://regimeapi.com) `https://regimeapi.com/mcp`
+  [![RegimeAPI MCP connector](https://glama.ai/mcp/connectors/io.github.garrenudy-ops/regimeapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.garrenudy-ops/regimeapi)
+  🔓 - Free macro and market-regime risk filter for AI trading agents, from public FRED, CFTC, EDGAR and Coinbase data.
 - [ReportGem 报告驿站](https://www.reportgem.com/mcp.html) `https://www.reportgem.com/mcp`
   [![ReportGem MCP connector](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.reportgem/report-gem-global-research)
   🔓 - Search 16M+ global investment bank reports, filings, earnings-call notes and charts; read cited source passages.
